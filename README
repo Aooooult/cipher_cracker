@@ -1,0 +1,40 @@
+# Cipher Studio 🔐
+
+A robust Python-based application for encrypting, decrypting, and performing cryptanalysis on classical ciphers. This project features a graphical user interface (GUI) and uses statistical methods to "crack" messages without needing a key.
+
+## ✨ Features
+
+* **Caesar Cipher**: Traditional shift cipher with support for any integer key (0-25).
+* **Vigenere Cipher**: Polyalphabetic substitution using a keyword for enhanced security.
+* **Automated Cracking**:
+    * Uses **Chi-Squared (chi^2) Frequency Analysis** to automatically find the most likely original English text.
+    * Implements **Kasiski-like analysis** (frequency matching) to guess Vigenere key lengths.
+* **User Interface**: Built with `tkinter`, providing a clean menu-driven experience for both Encryption and Decryption modes.
+* **Formatting Preservation**: Maintains original capitalization, spaces, and punctuation during the transformation process.
+
+## 🛠 Project Structure
+
+The project is organized into modular components:
+
+| File | Description |
+| `main.py` | The entry point containing the **Tkinter GUI** and application flow. |
+| `cesar.py` | Core logic for Caesar encryption, decryption, and frequency-based cracking. |
+| `vigenere.py` | Implementation of the Vigenere cipher and key-guessing algorithms. |
+| `frequency.py` | Mathematical module for calculating **Chi-squared scores** based on letter distribution. |
+| `data.py` | Contains the standard English letter frequency table and alphabet constants. |
+| `utils.py` | Helper functions for text sanitization and cleaning. |
+
+## 🚀 Getting Started
+
+### Prerequisites
+* Python 3.x
+
+### Installation
+1.  Clone the repository:
+    git clone [https://github.com/Aooooult/cipher-studio.git](https://github.com/Aooooult/cipher-studio.git)
+
+2.  Navigate to the project directory: cd cipher-studio
+
+### Running the App
+Execute the 'main.py' file to launch the GUI: 
+python main.py
