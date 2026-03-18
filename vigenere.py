@@ -93,7 +93,4 @@ def main():
 
     decrypted, key = crack(text)
     print(f"{key} \n {decrypted}")
-    
-
-main()
 
